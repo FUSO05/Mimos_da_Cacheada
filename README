@@ -1,0 +1,160 @@
+# 🌸 Mimos da Cacheada
+
+**Mimos da Cacheada** is a simple, emotional, and visually-driven website created to promote handmade products, including homemade cakes, cookies, and artisanal items (“bugigangas”), all inspired by a unique personal identity.
+
+---
+
+## 💡 Concept
+
+Mimos da Cacheada is more than a sweets shop — it’s a **personal brand** built around:
+
+- Curly hair identity (authenticity & personality)
+- Handmade care and creativity
+- Emotional gifting and special moments
+
+> People don’t just buy products — they buy affection, uniqueness, and story.
+
+---
+
+## 🎯 MVP Goal
+
+Create a **simple website** that:
+
+- Showcases products (cakes, cookies, handmade items)
+- Builds emotional connection through storytelling
+- Allows easy ordering (without complex e-commerce)
+- Promotes the brand visually
+
+---
+
+## 🧱 Website Structure (MVP)
+
+### 1. Hero Section
+- Brand name: *Mimos da Cacheada*
+- Tagline (example):
+  > “Doces e mimos feitos com carinho e personalidade”
+- Image of the creator + products
+
+---
+
+### 2. Products
+
+#### 🍰 Doces
+- Homemade cakes
+- Cookies
+- Desserts
+
+#### 🎁 Mimos Personalizados
+- Gift boxes
+- Custom sweet packs
+
+#### 🧶 Bugigangas
+- Handmade items
+- Small creative crafts
+
+---
+
+### 3. Signature Product
+
+**Box da Cacheada**
+- Combination of:
+  - Cookies
+  - Mini cake
+  - Handmade item
+  - Personalized message
+
+---
+
+### 4. Custom Orders
+
+לקוחות can:
+- Request custom cakes
+- Choose flavors
+- Create personalized gifts
+
+👉 Simple form or WhatsApp contact
+
+---
+
+### 5. About / Story
+
+Tell the story behind the brand:
+- Passion for baking and crafting
+- Personal identity (curly hair as a symbol)
+- Handmade philosophy
+
+---
+
+### 6. Contact & Ordering
+
+- WhatsApp button
+- Instagram link
+- Simple contact form
+
+---
+
+## 🎨 Design Guidelines
+
+- Warm, soft color palette
+- Handmade / natural aesthetic
+- Strong visual focus (photos > text)
+- Authentic, not overly polished
+
+---
+
+## 🚀 Tech Stack (suggested)
+
+- HTML / CSS / JavaScript (simple MVP)
+- Or:
+  - React / Next.js
+  - Tailwind CSS
+- Hosting:
+  - Vercel / Netlify
+
+---
+
+## 📦 Future Improvements
+
+- Online ordering system
+- Payment integration
+- Product catalog with pricing
+- Customer reviews
+- Delivery scheduling
+
+---
+
+## ❤️ Brand Values
+
+- Handmade with care
+- Authenticity
+- Creativity
+- Emotional connection
+- Personal touch
+
+---
+
+## 📸 Content Needed
+
+To launch:
+- Photos of cakes & cookies
+- Photos of handmade items
+- Personal photos (important for branding)
+- Short story text
+
+---
+
+## 📬 Contact
+
+Example:
+- Instagram: @mimosdacacheada
+- WhatsApp: +351 XXX XXX XXX
+
+---
+
+## ✨ Final Note
+
+This is a **lean MVP project** focused on validating the brand and attracting first customers — not building a complex system.
+
+Start simple. Grow with demand.
+
+---
